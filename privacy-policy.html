@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SpillSpend</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6fbf8;
+      --surface: #ffffff;
+      --surface-variant: #e6f2ec;
+      --text: #171d1a;
+      --muted: #4b5751;
+      --primary: #146c43;
+      --border: #d2ddd7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1512;
+        --surface: #171f1b;
+        --surface-variant: #1f2d26;
+        --text: #e1e8e4;
+        --muted: #a4b2ab;
+        --primary: #7cdba9;
+        --border: #2a3932;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.9rem;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+    .summary {
+      background: var(--surface-variant);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 28px;
+      font-size: 0.96rem;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+      color: var(--primary);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+    li { margin-bottom: 6px; }
+    a { color: var(--primary); }
+    code {
+      background: var(--surface-variant);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for SpillSpend</h1>
+    <p class="meta">
+      <strong>Developer:</strong> VK.Apps (Vamsi Krishna) &nbsp;|&nbsp;
+      <strong>Package:</strong> <code>dev.spillspend.offline</code> &nbsp;|&nbsp;
+      <strong>Effective Date:</strong> December 30, 2026
+    </p>
+
+    <div class="summary">
+      <strong>Short summary:</strong> SpillSpend is a local-first manual expense tracker. We do
+      <strong>not</strong> operate any developer servers, do <strong>not</strong> run ads or
+      analytics, do <strong>not</strong> read your SMS or bank messages, and do <strong>not</strong>
+      sell or share your personal data. All expense data stays on your device unless you
+      explicitly choose to back it up to your own Google Drive or export a file yourself.
+    </div>
+
+    <h2>1. Information We Collect</h2>
+    <p>
+      <strong>VK.Apps does not collect, store, or transmit your personal or financial data to any
+      developer-owned server.</strong> SpillSpend has no backend server and requires no account to
+      use its core expense-tracking features.
+    </p>
+    <p>Information you enter inside the app is stored locally on your device:</p>
+    <ul>
+      <li><strong>Display name (optional):</strong> Used solely for the greeting on the Home screen.</li>
+      <li><strong>Expense records:</strong> Amounts, categories, custom categories, tags, payment modes, dates, and optional short notes.</li>
+      <li><strong>Receipt attachments (optional):</strong> When you attach a receipt using Android's system document picker, SpillSpend stores only the document URI reference and filename locally. It never requests broad storage permissions and never uploads receipt files to any developer server.</li>
+      <li><strong>App preferences:</strong> Selected currency, theme mode, dynamic color toggle, chart view preferences, Quick-Add on launch preference, and backup schedule settings.</li>
+    </ul>
+
+    <h2>2. Optional Google Sign-In &amp; Google Drive Backup</h2>
+    <p>
+      Google Sign-In is completely optional. If you choose to sign in using Google Play services
+      so you can back up your data to your personal Google Drive, SpillSpend accesses:
+    </p>
+    <ul>
+      <li>Your basic Google account profile (name and email address), displayed locally inside the app to show your sign-in status.</li>
+      <li>The <strong>non-sensitive</strong> <code>https://www.googleapis.com/auth/drive.appdata</code> scope, which lets SpillSpend read and write its own backup file strictly inside your account's <strong>hidden private application data folder</strong>. SpillSpend cannot view, modify, or delete any other files in your Google Drive.</li>
+    </ul>
+    <p>
+      Backups (manual, hourly, daily, or weekly — based on the schedule you select) transfer
+      directly between your device and your own Google Drive over HTTPS. Your OAuth tokens are
+      stored encrypted locally on your device using Android Keystore (AES-256-GCM).
+    </p>
+    <p>
+      SpillSpend's use and transfer of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+      including the Limited Use requirements. For how Google handles your account data, see the
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+    </p>
+
+    <h2>3. Optional Currency Converter &amp; Exchange Rates</h2>
+    <p>
+      When you open the built-in Calculator's optional currency converter and refresh exchange
+      rates, SpillSpend fetches publicly available USD-based reference rates over HTTPS from
+      <code>open.er-api.com</code> (with fallback to <code>cdn.jsdelivr.net</code>). No expense
+      records, amounts, account details, or personal identifiers are included in these requests.
+      Built-in approximate rates remain available offline.
+    </p>
+
+    <h2>4. Local Exports &amp; Android System Backup</h2>
+    <ul>
+      <li><strong>CSV &amp; JSON export/import:</strong> Exports and imports use Android's Storage Access Framework so you choose the exact location and file.</li>
+      <li><strong>Android Auto Backup:</strong> SpillSpend allows standard Android app backup (<code>android:allowBackup="true"</code>) managed by your device's operating system and Google account settings, if enabled on your phone.</li>
+    </ul>
+
+    <h2>5. Feedback &amp; Contact Emails</h2>
+    <p>
+      If you use <strong>Report a bug</strong> or <strong>Contact developer</strong> in Settings,
+      SpillSpend opens your device's own email app pre-addressed to
+      <a href="mailto:vkapps.help@gmail.com">vkapps.help@gmail.com</a>. Nothing is sent
+      automatically; we only receive the information you choose to email us, and we use it solely
+      to respond and fix issues.
+    </p>
+
+    <h2>6. Permissions Used</h2>
+    <p>SpillSpend requests only the minimum permissions required for optional online features:</p>
+    <ul>
+      <li><code>INTERNET</code> — Used only for optional Google Sign-In / Google Drive backups and fetching public exchange rates.</li>
+      <li><code>ACCESS_NETWORK_STATE</code> — Used to check whether a connection is available before running optional backup or rate-refresh requests.</li>
+    </ul>
+    <p>
+      SpillSpend does <strong>not</strong> request SMS, call log, banking, contacts, location,
+      camera, microphone, broad storage, or advertising permissions.
+    </p>
+
+    <h2>7. Advertising, Analytics &amp; Data Sharing</h2>
+    <ul>
+      <li><strong>No advertisements</strong> or ad SDKs.</li>
+      <li><strong>No third-party analytics, crash-reporting trackers, or behavioral profiling SDKs.</strong></li>
+      <li><strong>No sale, rental, or sharing</strong> of user data with third parties or data brokers.</li>
+    </ul>
+
+    <h2>8. Data Retention &amp; Deletion</h2>
+    <p>You stay in complete control of your data at all times:</p>
+    <ul>
+      <li><strong>Local data:</strong> Edit or delete individual expenses, multi-select delete entries on the Home screen, clear app storage in Android Settings, or uninstall SpillSpend to permanently remove all local data from your device.</li>
+      <li><strong>Google Drive backup data:</strong> Sign out inside Settings to disconnect your account and remove stored tokens locally. To permanently delete SpillSpend's hidden backup from your Google Drive, open Google Drive on the web &rarr; <em>Settings</em> &rarr; <em>Manage apps</em> &rarr; <em>SpillSpend</em> &rarr; <em>Options</em> &rarr; <em>Delete hidden app data</em>. You can also revoke SpillSpend's access anytime in your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account permissions</a>.</li>
+      <li><strong>Support emails:</strong> Email us at <a href="mailto:vkapps.help@gmail.com">vkapps.help@gmail.com</a> if you would like us to delete any email correspondence you sent us.</li>
+    </ul>
+
+    <h2>9. Security</h2>
+    <p>
+      Local data is stored inside Android's private app sandbox. OAuth credentials and tokens are
+      encrypted at rest using Android Keystore (AES-256-GCM). All optional network requests
+      (Google APIs and exchange rate lookups) are transmitted exclusively over HTTPS/TLS.
+    </p>
+
+    <h2>10. Children's Privacy</h2>
+    <p>
+      SpillSpend is not directed to children under the age of 13, and we do not knowingly collect
+      personal information from children under 13.
+    </p>
+
+    <h2>11. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time (for example, if new features are added).
+      Any updates will be posted on this page with a revised <strong>Effective Date</strong>.
+    </p>
+
+    <h2>12. Contact Us</h2>
+    <p>
+      If you have any questions about this Privacy Policy or how SpillSpend handles your data,
+      contact us at:<br />
+      <strong>VK.Apps (Vamsi Krishna)</strong><br />
+      Email: <a href="mailto:vkapps.help@gmail.com">vkapps.help@gmail.com</a>
+    </p>
+
+    <footer>
+      SpillSpend &middot; Package <code>dev.spillspend.offline</code> &middot; Built with minimal permissions and local-first privacy.
+    </footer>
+  </main>
+</body>
+</html>
